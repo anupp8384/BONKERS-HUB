@@ -1,0 +1,139 @@
+/* ============================================
+   Pool Section
+   ============================================ */
+
+.pool-section {
+  position: relative;
+  z-index: 2;
+}
+
+.pool-deco-line {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 80px;
+  background: linear-gradient(180deg, transparent, var(--accent-amber), transparent);
+}
+
+.pool-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* Text */
+.pool-text {
+  position: relative;
+  z-index: 3;
+}
+
+.pool-text h3 {
+  margin-bottom: 0.8rem;
+}
+
+.pool-text h2 {
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, var(--accent-chalk) 0%, rgba(240, 237, 228, 0.6) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.pool-subtitle {
+  font-family: var(--font-subheading);
+  font-size: 1.1rem !important;
+  font-weight: 500;
+  color: var(--text-secondary) !important;
+  letter-spacing: 0.05em;
+  margin-bottom: 2rem;
+}
+
+.pool-features {
+  list-style: none;
+  margin-bottom: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.pool-features li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.feature-icon {
+  color: var(--accent-amber);
+  font-size: 0.5rem;
+}
+
+/* Images */
+.pool-images {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  z-index: 2;
+}
+
+.pool-image-card {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 16/9;
+  background: var(--bg-surface);
+}
+
+.pool-image-card .img-placeholder,
+.pool-image-card .pool-photo {
+  border-radius: 8px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pool-image-1 {
+  width: 100%;
+}
+
+.pool-image-2 {
+  width: 90%;
+  margin-left: auto;
+}
+
+.pool-image-3 {
+  width: 95%;
+}
+
+.pool-image-glow {
+  position: absolute;
+  bottom: -20px;
+  left: 10%;
+  right: 10%;
+  height: 40px;
+  background: radial-gradient(ellipse, rgba(15, 35, 24, 0.5), transparent);
+  filter: blur(15px);
+  z-index: -1;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .pool-inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .pool-image-2 {
+    width: 100%;
+  }
+
+  .pool-image-3 {
+    width: 100%;
+  }
+}

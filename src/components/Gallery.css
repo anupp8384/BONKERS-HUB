@@ -1,0 +1,107 @@
+/* ============================================
+   Gallery Section
+   ============================================ */
+
+.gallery-section {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(15, 35, 24, 0.3) 0%, transparent 50%),
+    var(--bg-primary);
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.gallery-header h3 {
+  margin-bottom: 0.5rem;
+}
+
+.gallery-header h2 {
+  background: linear-gradient(180deg, var(--accent-chalk) 0%, rgba(240, 237, 228, 0.5) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Masonry Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 200px;
+  gap: 1rem;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.gallery-item .img-placeholder,
+.gallery-item .gallery-photo {
+  border-radius: 8px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s var(--ease-out-expo);
+}
+
+.gallery-item:hover .img-placeholder,
+.gallery-item:hover .gallery-photo {
+  transform: scale(1.05);
+}
+
+/* Sizes */
+.gallery-tall {
+  grid-row: span 2;
+}
+
+.gallery-wide {
+  grid-column: span 2;
+}
+
+/* Hover Overlay */
+.gallery-item-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(13, 13, 13, 0.7) 100%);
+  opacity: 0;
+  transition: opacity 0.4s var(--ease-out-expo);
+  display: flex;
+  align-items: flex-end;
+  padding: 1.2rem;
+}
+
+.gallery-item:hover .gallery-item-overlay {
+  opacity: 1;
+}
+
+.gallery-item-number {
+  font-family: var(--font-accent);
+  font-size: 1.5rem;
+  color: var(--accent-amber);
+  opacity: 0.6;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 160px;
+  }
+}
+
+@media (max-width: 500px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 200px;
+  }
+
+  .gallery-wide {
+    grid-column: span 1;
+  }
+}

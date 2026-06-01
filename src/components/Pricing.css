@@ -1,0 +1,177 @@
+/* ============================================
+   Pricing Section
+   ============================================ */
+
+.pricing-section {
+  position: relative;
+  z-index: 2;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.pricing-header h3 {
+  margin-bottom: 0.5rem;
+}
+
+.pricing-header h2 {
+  margin-bottom: 1rem;
+}
+
+/* Cards Grid */
+.pricing-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card */
+.pricing-card {
+  position: relative;
+  background: rgba(15, 35, 24, 0.3);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pricing-card:hover {
+  border-color: rgba(212, 160, 23, 0.3);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Highlight Card */
+.pricing-card-highlight {
+  border-color: var(--accent-amber);
+  background: linear-gradient(180deg, rgba(212, 160, 23, 0.08) 0%, rgba(15, 35, 24, 0.3) 100%);
+  transform: scale(1.03);
+}
+
+.pricing-card-highlight:hover {
+  transform: scale(1.03) translateY(-4px);
+}
+
+.card-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent-amber);
+  color: var(--bg-primary);
+  font-family: var(--font-subheading);
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  filter: grayscale(0.3);
+}
+
+.card-title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--accent-chalk);
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.card-price {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.2rem;
+  margin-bottom: 0.3rem;
+}
+
+.card-price-symbol {
+  font-family: var(--font-subheading);
+  font-size: 1rem;
+  color: var(--accent-amber);
+  margin-top: 0.3rem;
+}
+
+.card-price-value {
+  font-family: var(--font-accent);
+  font-size: 2.5rem;
+  color: var(--accent-chalk);
+  line-height: 1;
+}
+
+.card-unit {
+  font-family: var(--font-subheading);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.card-features {
+  list-style: none;
+  width: 100%;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.card-features li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-align: left;
+}
+
+.card-features li svg {
+  flex-shrink: 0;
+  color: var(--accent-amber);
+}
+
+.pricing-card .btn {
+  width: 100%;
+  justify-content: center;
+  margin-top: auto;
+}
+
+/* Note */
+.pricing-note {
+  text-align: center;
+  margin: 2.5rem auto 0;
+  font-size: 0.85rem !important;
+  color: var(--text-muted) !important;
+  font-style: italic;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .pricing-cards {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+
+  .pricing-card-highlight {
+    transform: none;
+    order: -1;
+  }
+
+  .pricing-card-highlight:hover {
+    transform: translateY(-4px);
+  }
+}

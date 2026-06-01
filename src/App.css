@@ -1,0 +1,8 @@
+.app-wrapper {
+  opacity: 0;
+  animation: appFadeIn 0.8s var(--ease-out-expo) 0.1s forwards;
+}
+
+@keyframes appFadeIn {
+  to { opacity: 1; }
+}
